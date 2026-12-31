@@ -1,3 +1,4 @@
+import { TOKEN_STORAGE_KEY } from "@/config/constants";
 import { logoutUser } from "@/store/use-auth-store";
 import axios from "axios";
 
@@ -6,9 +7,9 @@ const axiosInstance = axios.create({
   withCredentials: true,
 });
 
-const getToken = () => localStorage.getItem("__bw__token__");
 
 axiosInstance.interceptors.request.use((config) => {
+  const getToken = () => localStorage.getItem(TOKEN_STORAGE_KEY);
   const token = getToken();
 
   if (token) {
