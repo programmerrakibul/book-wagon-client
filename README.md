@@ -169,7 +169,7 @@ The build output will be in the `dist` directory.
 
 **Md. Rakibul Islam**
 
-- [Portfolio](<[rakibul00206@gmail.com](https://programmer-rakibul.vercel.app/)>)
+- [Portfolio](https://programmer-rakibul.vercel.app/)
 - [LinkedIn](https://www.linkedin.com/in/programmer-rakibul/)
 - [GitHub](https://github.com/programmerrakibul)
 - [Email](rakibul00206@gmail.com)
